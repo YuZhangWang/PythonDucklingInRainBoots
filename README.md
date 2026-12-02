@@ -30,7 +30,7 @@
 | 原始目录 | `Python/03DucklingInRainBoots` |
 | 早期聚合仓库 | [`Python-Demo`](https://github.com/YuZhangWang/Python-Demo) |
 | 独立仓库 | [`PythonDucklingInRainBoots`](https://github.com/YuZhangWang/PythonDucklingInRainBoots) |
-| 配套博客 | [Python Turtle 创意绘图集](https://yuzhang.wang/project-python-duckling-in-rain-boots/) |
+| 配套博客 | [Python Turtle 创意绘图集](https://yuzhang.wang/295-python-duckling-in-rain-boots/) |
 
 ## 目录结构
 
@@ -161,7 +161,7 @@ def Head():
 
 ## 相关文章
 
-- 博客文章：[Python Turtle 创意绘图集](https://yuzhang.wang/project-python-duckling-in-rain-boots/)
+- 博客文章：[Python Turtle 创意绘图集](https://yuzhang.wang/295-python-duckling-in-rain-boots/)
 - GitHub 仓库：[PythonDucklingInRainBoots](https://github.com/YuZhangWang/PythonDucklingInRainBoots)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
